@@ -1,4 +1,4 @@
-# Semantic chunking and reranking
+# Building AI retrieval with semantic chunking and reranking
 
 A Python retrieval pipeline builds structured chunks, stores embeddings in Chroma and reranks results without LangChain.
 
